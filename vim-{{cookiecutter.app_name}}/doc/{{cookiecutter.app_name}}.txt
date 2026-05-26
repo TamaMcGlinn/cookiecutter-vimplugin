@@ -1,0 +1,40 @@
+*{{cookiecutter.app_name}}*  A plugin for Vim / NeoVim
+{{cookiecutter.app_name}}                                                 *{{cookiecutter.app_name}}*
+
+Author:  {{cookiecutter.full_name}} <https://github.com/{{cookiecutter.github_username}}>
+License: Same terms as Vim itself (see |license|)
+
+==============================================================================
+INTRODUCTION                                                  *{{cookiecutter.app_name}}-intro*
+
+{{cookiecutter.app_name}} is ...
+
+==============================================================================
+PREREQUISITES                                              *{{cookiecutter.app_name}}-prereqs*
+
+Flog supports Vim 8, Vim 9, and Neovim.
+
+==============================================================================
+COMMANDS                                                   *{{cookiecutter.app_name}}-commands*
+
+------------------------------------------------------------------------------
+FOO COMMANDS                                        **
+
+------------------------------------------------------------------------------
+BAR COMMANDS                                          **
+
+==============================================================================
+MAPPINGS                                                 *{{cookiecutter.app_name}}-mappings*
+
+==============================================================================
+SETTINGS                                                 *{{cookiecutter.app_name}}-settings*
+
+==============================================================================
+FUNCTIONS                                                *{{cookiecutter.app_name}}-functions*
+
+                                                                 *{{cookiecutter.app_name}}#Foo()*
+{{cookiecutter.app_name}}#Foo()
+
+  Runs {command}.
+
+ vim:tw=78:ts=8:ft=help
