@@ -31,15 +31,22 @@ $ cd ~/.vim/plugged
 $ cookiecutter gh:{{cookiecutter.github_username}}/cookiecutter-vimplugin
 ```
 
-Answer the prompt for your plugin name:
+Answer the prompts:
 ```console
+  [1/3] app_name (myvimplugin): echo     
+  [2/3] github_username (TamaMcGlinn): YourName
+  [3/3] full_name (Tama McGlinn): Your Name
 ```
 
 Enter the project and take a look around:
 ```console
-$ cd echoserver/
+$ cd vim-echo/
 $ ls
+README.md  autoload  doc  ftplugin  plugin
+$ vim README.md
 ```
+
+Edit the README.md and doc/echo.txt, maybe delete the ftplugin if your plugin doesn't have its own filetype, etc.
 
 ## Setting your defaults
 
